@@ -1,4 +1,4 @@
-IMAGE_NAME ?= orion
+IMAGE_NAME ?= orion-client
 
 .PHONY: build run clean delete-images
 
