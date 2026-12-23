@@ -1,6 +1,6 @@
 [Unit]
 Description=Orion Client — gRPC daemon for IV&V hardware validation
-Documentation=https://github.com/SiliconCentric/Orion-Client
+Documentation=https://github.com/soccentric-orion/Orion-Client
 After=network-online.target
 Wants=network-online.target
 StartLimitIntervalSec=60
